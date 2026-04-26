@@ -1,0 +1,7 @@
+.build/
+*.o
+*.a
+*.dSYM/
+.DS_Store
+.claude/
+docs/
